@@ -1,53 +1,77 @@
 # Idées Cadeaux Céline
 
+## Sport
+
+- Porte vélo pour voiture (pour 3 vélo)
+- monoculaire ou paire de jumelle pour rando
+- cession réalité virtuelle type eva ou équivalent
+
+
 ## Divers
 
-- Bon pour massage
-- bon pour un soin
-- place pour un spectacle d'humoriste ou autre - ex Montreux comedy
-- sac à main marron foncé ou noir – taille médiane – (qui ferme complétement avec fermeture éclair pas juste un bouton pression)
-- souris ergonomique
-- Coffret massage madérothérapie (voir nature et découverte)
-- coussin de massage shiatsu
-- cours golf (golf miramas)
-- mineraux pour ma collection
-
-## voyage
-
-- weekend en suisse pour le montreux comedy
-  ou n'importe ou ;)
-
-## Jeux
-
-- [stellarscope](https://www.natureetdecouvertes.com/optique-astronomie/telescopes/accessoires-astronomie/stellarscope-53162410)
-
-## Maison/Deco
-
-- Congélateur armoire à tiroir pour le garage
-- Un robot cuiseur
-- un joli miroir pour l'entrée avec cadre en bois
-- fontaine d'interieur
-- aspirateur à main sans fil
-- lampe catalytique
-- carré potager surelevé
+- Set outils plantes d'appartement (pour l’entretien de mes terrarium)
+- kit bonsai ([exemple](https://www.natureetdecouvertes.com/deco-maison/plantes-interieur/plantes-atypiques/kit-bonsai-a-faire-pousser-50177010))
+-  classeur de rangement de puzzles 1500 ou 2000 pieces
+-  puzzle 1500 ou 2000 pièces
+-  sterilisateur bocaux
+-  robot aspirateur
+-  batterie externe pour téléphone
+-  [projecteur intérieur](https://amzn.eu/d/0dmaNaJ5)
 
 ## Bijoux
 
 - Chaine avec pendentif en argent ou or blanc
-- Bracelet en argent ou or blanc
+- bracelet jonc (maille polonaise, corde ou torsade)
+-  charmes pandora
+-  boucle d'oreille
+- bague
 
-## Sport
+## Vetements
 
-- pilate ring
-- Porte vélo pour voiture (pour 3 vélo)
-- Bâton marche nordique 
+- Bon achat chez armand thiery
+- [Valet de chambre](https://amzn.eu/d/0zpTVn3)
+- sac cabaia crossbody adventurer medium
 
-## Autres
+## Sortie
 
-- crime en image - nature et découvertes
-- Menez votre propre enquête
-- Claude Cancès – brigade mondaine
-- [cartes a jouer pour bouger](https://www.natureetdecouvertes.com/livres-loisirs/librairie-bien-etre/activites-physiques/cartes-a-jouer-pour-bouger-10250110)
-- [kit fabrication gateaux magic shaker](https://www.natureetdecouvertes.com/thes-epicerie/a-faire-soi-meme/kit-cuisine/kit-fabrication-gateaux-magic-shaker-61186280)
-- arrêtez d'assassiner vos plantes - larrousse
-- roch et mineraux - chris pellant
+- place pour un spectacle d'humoriste ou autre (verino par exemple, shen yun)
+  - Ballet 
+  - opéra 
+
+## Deco
+
+- Carte du monde en bois avec drapeau – comme ce qu’on avait vu au marché de noel à Lyon
+- Fontaine d'intérieur
+- tableau en plusieurs panneaux pour le salon - thème montagne, lac, neige
+- [Plaque Métal Décorative, Golden mountains and Tree - avec cadre bois](https://www.juniqe.com/fr/produit/affiche/golden-mountain-tree-629023-pst?size=105x148&frameGroup=holzrahmen&frameType=holzrahmen-schwarz&matType=mat-weiss&matSize=0&utm_source=google&utm_medium=cpc_shopping_generic&utm_campaign=23869395766..&utm_content=pst-holzrahmen-d629023&trc_gcmp_id=23869395766&gad_source=1&gad_campaignid=23864969975&gbraid=0AAAAADoRQQ0-mN3uND073XHdJsUPpr1uL&gclid=CjwKCAiAn4XYBhA-EiwA8176Ff9b1WK8niJ-mC-flvO6Wr_cid6I4tutNBsqg3vte4S7euXE1tN2txoC218QAvD_BwE)
+
+## Bien être
+
+- Bon pour massage
+- bon pour un soin
+
+## Insolite
+
+- rage room - lancon provence
+- [initiation pilotage drone](https://www.adrenactive.com/pilotage-drone-salon-de-provence-9159.htm)
+- escape game (en salle ou en pleine nature)
+- [st michel l'observatoire](https://www.centre-astro.com/grand-public/soiree-decouverte/)
+
+
+## Livre
+
+- Chroniques d’une Psycho de Lily Lou
+- H Y ANNA - serie petit crime et jardins secret
+- Preston &child serie de Pendergast
+- Le Grand Guide de l'Astronomie 10e ED - preface hubert reeves
+  ou Le Guide de l'astronome débutant
+- Conserves et Bocaux Maison - Le Guide Complet: 150 Recettes de Légumes, Fruits et Condiments pour Toute l'Année
+de Camille Duval (Auteur)
+- 300 énigmes Cosy crimes à l'heure du thé
+- Murdoku© l'original - 80 énigmes à résoudre pour démasquer le meurtrier
+- Les gâteaux de nos grands-mères, gourmands et réconfortants 
+
+## Film
+
+
+  

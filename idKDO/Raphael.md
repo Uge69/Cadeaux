@@ -1,28 +1,35 @@
 # Idées Cadeaux Raphaël
 
-## Jardin
-
-- Petite cabane
-
 ## Jeux
 
-- Camion
-- Avion
-- Tractopelle
-- Mini établi ou cuisinière
+- ordi educatif bilingue spiderman (vu à leclerc)
+- Camion de recyclage lego city
 - [Boite anti ennui](https://www.natureetdecouvertes.com/enfant/librairie/decouverte-apprentissage/la-boite-anti-ennui-11209630)
-- Jeux de pêche à la ligne
-- [Camion de pompier duplo](https://www.lego.com/fr-fr/product/fire-engine-10969)
-- [Smart Games](https://www.smartgames.eu/fr/collection/jeux-préscolaires) (il a déjà les 3 petit cochons)
+- playmobil : véhicule avec remorque à chevaux
 - mini piano
-- [Kihhvlo Jeux de Société Peche a la Ligne Enfant Jeu de Pêche Musical - 21 Poissons](https://amzn.eu/d/f0vRnRZ)
+- jeu de construction magnétique geomag ou educamagnetics
+- ~~[magic 3g light - vtech](https://amzn.eu/d/059ypHqg)~~
+
+## Jeux société
+
+- [JEU DU LOUP - GARE À VOUS !](https://www.avenuedesjeux.com/editions-auzou-jeux-de-cartes-jeu-du-loup-gare-a-vous.1414050.html)
+- ~~[Mon premier jeu de Bataille](https://www.avenuedesjeux.com/editions-auzou-mon-premier-jeu-de-bataille.157323.html#description-nav)~~
+- [Smart Games](https://www.smartgames.eu/fr/collection/jeux-préscolaires) (il a déjà les 3 petit cochons et le petit chaperon rouge)
+  ex : [Lapin et Magicien](https://gamesbysmart.com/fr/lapin-et-magicien?_gl=1*1dmha6v*_up*MQ..*_gs*MQ..&gclid=CjwKCAiAlMHIBhAcEiwAZhZBUtHkumTk1aYB-X-qoVQXlPup96gDExBYG5ogVhfLHWORMlDiLNV4IBoCbeMQAvD_BwE)
+  - ~~Le loup et les 7 chevraux~~
+- docteur maboul
 
 ## Livres
 
-- 365 histoires pour le soir (on a déjà le tome 5)
+- [Ma Première Aventure](https://ma-premiere-aventure.fr/)
+  - ~~Découverte de l'atlantide~~
 
 ## Maison
 
-- Rangement chambre (Voir quoi exactement (dimension, etc...))
-- Mini panier de basquet ?
-- Brosse a dent électrique
+- Calendier educatif
+
+## Idées pour plus grand
+
+- [Logo Burg](https://logoburg.de/)
+- [Bridge or Bust](https://www.upperstory.com/fr/bridgeorbust)
+- [Trackfusion](https://bebeetbambin.fr/products/trackfusion)
